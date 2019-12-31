@@ -6,7 +6,7 @@ For an introduction to the product, read the [Overview](https://github.com/Dunca
 
 For installation details, read the [Installation Manual](https://github.com/DuncanUszkay1/Patchwork/wiki/Installation-Manual)
 
-If you're interesting in contributing, you can go to the [project board]() and try picking off an issue, or if you have your own idea please feel free to post a PR or reach out to me.
+If you're interesting in contributing, you can go to the [project board](https://github.com/DuncanUszkay1/Patchwork/projects/1) and try picking off an issue, or if you have your own idea please feel free to post a PR or reach out to me.
 
 ## Relevant Links:
 
