@@ -2,7 +2,7 @@ This guide is written using information from my own setup (OSX). If you have a d
 
 1. Clone the repository (```git clone https://github.com/DuncanUszkay1/Patchwork```)
 2. Install Rust following the instructions here: https://www.rust-lang.org/tools/install
-3. Run Cargo Update
+3. Run ```cargo update```
 4. Install Minecraft: https://www.minecraft.net/en-us/get-minecraft
 5. Install version 1.13.2: https://help.mojang.com/customer/portal/articles/1475923-changing-game-versions
 6. Open two console windows and move them into the project directory
