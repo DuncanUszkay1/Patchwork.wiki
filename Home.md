@@ -8,7 +8,7 @@ For installation details, read the [Installation Manual]()
 
 This webpage defines the protocol that we will be implementing
 - https://wiki.vg/Protocol 
-We implement the version 1.13.2 of Minecraft
+We implement version 1.13.2 of Minecraft
 
 ## Tech Docs
 - [Services](https://github.com/DuncanUszkay1/Patchwork/wiki/Services)
