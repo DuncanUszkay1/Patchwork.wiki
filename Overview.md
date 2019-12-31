@@ -20,6 +20,6 @@ From the perspective of the server, it will begin forwarding packets received fr
 -  
 
 ### Is this really P2P?
-There is no central authority, so I'd argue that it is. The more uniform the distribution of players is across different positions in the XZ (horizontal) plane, the more distributed we get. If all players are within a single server, then its as though they all logged into that single server and we aren't getting any of the advantages of P2P.
+There is no central authority, so I'd argue that it is. The more uniform the distribution of players is across different positions in the XZ (horizontal) plane, the more distributed we get. If all players are within a single map, then its as though they all logged into that single peer and we aren't getting any of the advantages of P2P.
 
 
