@@ -18,3 +18,6 @@ This doesn't come for free though- there have certainly been times where I felt 
 
 ### Unidirectional Channels
 In the context of the game server, downstream errors tend to be either tolerable or unrecoverable. This is an assumption that I've made that could possibly be challenged given new information, but so far I haven't found a real use case for backwards feedback. This assumption greatly simplifies the code- our services no longer have to worry about anything going wrong in the downstream, they are effectively simple functions that take a message, their own state, and output a set of state changes and messages of their own to send to other services. It also makes everything asynchronous by default, since the services can only communicate asynchronously.
+
+## Example Service
+[Here](https://github.com/DuncanUszkay1/Patchwork/blob/master/src/services/game_state/player.rs) is the code for the player service. You should be able to identify the messages, how they alter the player state, and how they make calls to other services (the send_packet macro expands into a call to the messenger service)
