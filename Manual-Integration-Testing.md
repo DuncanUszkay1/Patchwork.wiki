@@ -4,3 +4,4 @@ As of writing this, we have no tests whatsoever. We should write up unit tests a
 * Connect to the server you turned on first on one client
 * Connect to the server you turned on second. Look to see the terrain of the other server and the other player
 * Move around the player on the first server, ensure that the other player can see you move
+* Move the player on the second server onto the first server's map, ensure that there are no visual hiccups
