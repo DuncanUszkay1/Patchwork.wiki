@@ -2,7 +2,7 @@ Welcome to the Patchwork wiki!
 
 For an introduction to the product, read the [Overview](https://github.com/DuncanUszkay1/Patchwork/wiki/Overview)
 
-For installation details, read the [Installation Manual]()
+For installation details, read the [Installation Manual](https://github.com/DuncanUszkay1/Patchwork/wiki/Installation-Manual)
 
 ## Relevant Links:
 
