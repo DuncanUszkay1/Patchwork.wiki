@@ -6,8 +6,8 @@ This guide is written using information from my own setup (OSX). If you have a d
 5. Install version 1.13.2: https://help.mojang.com/customer/portal/articles/1475923-changing-game-versions
 6. Open two console windows and move them into the project directory
 7. Run ```cargo update``` in one of the two windows
-8. In the first console: ```PORT=8601 PEER_PORT=8602 cargo run```
-9. In the second console: ```PORT=8602 PEER_PORT=8601 cargo run```
+8. In the first console: ```LOG=trace PORT=8601 PEER_PORT=8602 cargo run```
+9. In the second console: ```LOG=trace PORT=8602 PEER_PORT=8601 cargo run```
 10. Run Minecraft, and connect to localhost:8601
 11. Run another window of Minecraft. Ignore the warning that pops up, click "Start Anyway"
 12. In this second window, connect to localhost:8602
