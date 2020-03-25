@@ -1,4 +1,4 @@
-This guide is written using information from my own setup (OSX). If you have a different setup and run into issues please open a ticket.
+This guide is written using information from my own setup (OSX) We have also had some contributors who used Windows without issues. If you have a different setup and run into issues please open a ticket.
 
 1. Clone the repository (```git clone https://github.com/DuncanUszkay1/Patchwork```)
 2. Install Rust following the instructions here: https://www.rust-lang.org/tools/install
