@@ -1,4 +1,4 @@
-We use a services/actors model. Here's how it works:
+We use a services model. Here's how it works:
 
 Each service gets its own thread running a looping function. This function holds some portion of the state, and reads from a list of messages that result in alterations to the state as well as calls to other services or potentially other side effects. 
 
