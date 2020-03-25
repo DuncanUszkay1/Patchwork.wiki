@@ -1,5 +1,3 @@
-(Disclaimer- check the last updated date on this article before getting confused by things that have changed since it was written)
-
 ### TLDR
 Player anchoring is the term we use to designate the proxying the server does when a player walks onto a peers map.
 
