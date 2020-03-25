@@ -1,6 +1,6 @@
 We use a services model. Here's how it works:
 
-Each service gets its own thread running a looping function. This function holds some portion of the state, and reads from a list of messages that result in alterations to the state as well as calls to other services or potentially other side effects. 
+Each service gets its own thread running a looping function. This function holds some portion of the state, and reads from a list of messages that result in alterations to the state as well as calls to other services or potentially other side effects such as printing to the console or sending data over sockets. 
 
 ## State
 The service holds a part of the state of the server. For instance, the player state service holds a list of all the players and their properties. Nothing in the codebase can interact with that list of players outside of that service.
