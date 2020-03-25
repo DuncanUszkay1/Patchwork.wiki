@@ -27,6 +27,7 @@ From the perspective of the server, it will begin forwarding packets received fr
 ### Is this really P2P?
 There is no central authority, so I'd argue that it is. The more uniform the distribution of players is across different positions in the XZ (horizontal) plane, the more distributed we get. If all players are within a single map, then its as though they all logged into that single peer and we aren't getting any of the advantages of P2P.
 
-### What to look at next
-If you're interested in some of the technical details of how we accomplish this, check out the article on [player anchoring](https://github.com/DuncanUszkay1/Patchwork/wiki/Player-Anchoring)
+### Next Steps
+- If you want to try it out for yourself, you can follow the [installation guide](https://github.com/DuncanUszkay1/Patchwork/wiki/Installation-Manual)
+- If you're interested in reading more about the implementation, check out [player anchoring](https://github.com/DuncanUszkay1/Patchwork/wiki/Player-Anchoring) and the rest of the articles on the sidebar
 
